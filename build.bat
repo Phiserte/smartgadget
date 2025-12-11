@@ -1,0 +1,1 @@
+g++ main.cpp -std=gnu++17 -lws2_32 -o app.exe
